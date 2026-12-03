@@ -13,7 +13,7 @@ window.MONITOR_CONFIG = {
 
   // Caixa de correio monitorada (compartilhada). O usuário que faz login
   // precisa ter permissão de leitura nela (Acesso Total / Full Access).
-  mailbox: "refreitas@commcenter.com.br",
+  mailbox: "autoreply_infra@commcenter.com.br",
 
   // Remetentes/destinatários monitorados.
   parceiros: [
